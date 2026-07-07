@@ -1,0 +1,142 @@
+<ion-header>
+  <ion-toolbar color="success">
+    <ion-title>Form Pendaftaran</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card>
+
+    <ion-card-header class="ion-text-center">
+      <ion-card-title>
+        📝 Data Calon Siswa
+      </ion-card-title>
+
+      <ion-card-subtitle>
+        Silakan isi data dengan lengkap
+      </ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+
+      <ion-item>
+        <ion-icon name="person-outline" slot="start"></ion-icon>
+        <ion-label position="floating">Nama Siswa</ion-label>
+        <ion-input [(ngModel)]="form.nama_siswa"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="location-outline" slot="start"></ion-icon>
+        <ion-label position="floating">Tempat Lahir</ion-label>
+        <ion-input [(ngModel)]="form.tempat_lahir"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="calendar-outline" slot="start"></ion-icon>
+        <ion-label position="floating">Tanggal Lahir</ion-label>
+        <ion-input
+          type="date"
+          [(ngModel)]="form.tanggal_lahir">
+        </ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="people-outline" slot="start"></ion-icon>
+        <ion-label>Jenis Kelamin</ion-label>
+
+        <ion-select [(ngModel)]="form.jenis_kelamin">
+
+          <ion-select-option value="Laki-laki">
+            Laki-laki
+          </ion-select-option>
+
+          <ion-select-option value="Perempuan">
+            Perempuan
+          </ion-select-option>
+
+        </ion-select>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="flag-outline" slot="start"></ion-icon>
+        <ion-label position="floating">Kewarganegaraan</ion-label>
+        <ion-input [(ngModel)]="form.kewarganegaraan"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="card-outline" slot="start"></ion-icon>
+        <ion-label position="floating">NIK</ion-label>
+        <ion-input [(ngModel)]="form.nik"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="person-add-outline" slot="start"></ion-icon>
+        <ion-label position="floating">Anak Ke</ion-label>
+        <ion-input
+          type="number"
+          [(ngModel)]="form.anak_ke">
+        </ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="people-circle-outline" slot="start"></ion-icon>
+        <ion-label position="floating">Jumlah Saudara</ion-label>
+        <ion-input
+          type="number"
+          [(ngModel)]="form.jumlah_saudara">
+        </ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="book-outline" slot="start"></ion-icon>
+        <ion-label position="floating">Agama</ion-label>
+        <ion-input [(ngModel)]="form.agama"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="school-outline" slot="start"></ion-icon>
+        <ion-label position="floating">Cita-Cita</ion-label>
+        <ion-input [(ngModel)]="form.cita_cita"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="heart-outline" slot="start"></ion-icon>
+        <ion-label position="floating">Hobi</ion-label>
+        <ion-input [(ngModel)]="form.hobi"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="medkit-outline" slot="start"></ion-icon>
+        <ion-label position="floating">Imunisasi</ion-label>
+        <ion-input [(ngModel)]="form.imunisasi"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="document-text-outline" slot="start"></ion-icon>
+        <ion-label position="floating">Nomor KK</ion-label>
+        <ion-input [(ngModel)]="form.no_kk"></ion-input>
+      </ion-item>
+
+      <br>
+
+      <ion-button
+        color="success"
+        expand="block"
+        size="large"
+        (click)="simpan()">
+
+        <ion-icon
+          name="save-outline"
+          slot="start">
+        </ion-icon>
+
+        Daftar Sekarang
+
+      </ion-button>
+
+    </ion-card-content>
+
+  </ion-card>
+
+</ion-content>
